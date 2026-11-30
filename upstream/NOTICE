@@ -1,0 +1,58 @@
+MousePods
+Copyright 2026 Matteo Gaudioso (starman-tech) — https://github.com/starman-tech/mousepods
+
+This product includes software and research developed by Matteo Gaudioso:
+the first public documentation of how AirPods (3rd generation) expose their
+motion sensors through Apple RemoteHID (HID over AACP), and the MousePods
+Linux head mouse built on it.
+
+Licensing:
+  * Source code ............................ Apache License 2.0 (LICENSE)
+  * Documentation, findings, captures ...... Creative Commons Attribution 4.0
+                                              (docs/LICENSE-CC-BY-4.0.txt)
+
+Under Apache-2.0 section 4(d), redistributions and derivative works must keep
+this NOTICE (or its attribution text) in their NOTICE file, documentation or
+"about" screen. Under CC BY 4.0, any reuse of the findings must credit
+"Matteo Gaudioso (starman-tech), MousePods", link to the repository above and
+say if changes were made.
+
+Optional third-party dependency (not included in this distribution):
+  * garmin-ble (https://github.com/gwerneckp/garmin-ble), AGPL-3.0-only, used
+    only by the optional Garmin module (garmin/) and installed separately with
+    requirements-garmin.txt. No garmin-ble code is copied here. A distribution
+    that bundles MousePods with garmin-ble must comply with the AGPL-3.0 for
+    the combined work. See docs/GARMIN.md.
+
+Not affiliated with Apple Inc. or Garmin Ltd. AirPods is a trademark of Apple Inc.;
+Garmin, quatix and Connect IQ are trademarks of Garmin Ltd.
+
+Head-tracking bridge for Proton/Wine games (native/), contributed by Henning Norden:
+  Copyright 2026 Henning Norden — https://github.com/henningnorden/mousepods
+  native/npclient.c and native/freetrackclient.c are derived from opentrack
+  (https://github.com/opentrack/opentrack), Copyright (c) Stanislaw Halik and
+  contributors, ISC licence:
+    Permission to use, copy, modify, and/or distribute this software for any
+    purpose with or without fee is hereby granted, provided that the above
+    copyright notice and this permission notice appear in all copies.
+  opentrack's npclient originates from linux-track by uglyDwarf
+  (https://github.com/uglyDwarf/linuxtrack), MIT licence. The FreeTrack
+  protocol types (native/fttypes.h) were translated by the FaceTrackNoIR /
+  FreeTrack teams. native/trackir_games.csv is opentrack's
+  "settings/facetracknoir supported games.csv" (same ISC licence); the TrackIR
+  "Enhanced" table decoding in trackir_tables.py follows opentrack's csv/csv.cpp.
+
+Head-tracker HID headsets (hid_headtracker.py): protocol details and axis mapping from
+  SonyTrackerLinux, Copyright (c) kdani3 — https://github.com/kdani3/SonyTrackerLinux — MIT licence:
+    Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+    and associated documentation files, to deal in the Software without restriction, subject to the
+    condition that the above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+windows/aap-poc/bthcli/sys and windows/aap-poc/common are modified files from Microsoft's
+Windows-driver-samples (bluetooth/bthecho), Copyright (c) Microsoft Corporation, licensed under the
+Microsoft Public License (MS-PL), see windows/aap-poc/LICENSE-MS-PL.
+
+Spatial audio downloads, on first use, the MIT KEMAR HRTF measurements by Bill Gardner and Keith
+Martin (MIT Media Lab) in the SOFA format from sofacoustics.org; the file is not shipped with
+MousePods (hrtf_download.py, docs/SPATIAL_AUDIO.md).
